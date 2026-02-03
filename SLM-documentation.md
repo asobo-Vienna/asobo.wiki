@@ -34,7 +34,7 @@ The project uses a Kanban board to track progress of user stories and tasks.
 - **Done:** Completed and merged user stories
 
 **Screenshot:**  
-<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/df28398a-4a6b-4866-b8f8-a44a1dd4a950" />
+<img style="max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/df28398a-4a6b-4866-b8f8-a44a1dd4a950" />
 > Screenshot of the Kanban board showing all columns and at least one user story in each relevant state.
 ---
 
