@@ -1,5 +1,3 @@
-# Project Documentation
-
 ## 1. Overview
 
 This document describes the development workflow used in Asobo. It covers task management with a Kanban board, branching strategy, pull request process, and the concrete steps followed to implement a user story from assignment to merge.
@@ -36,7 +34,7 @@ The project uses a Kanban board to track progress of user stories and tasks.
 - **Done:** Completed and merged user stories
 
 **Screenshot:**  
-![alt text](image.png)
+<img width="1911" height="775" alt="image" src="https://github.com/user-attachments/assets/df28398a-4a6b-4866-b8f8-a44a1dd4a950" />
 > Screenshot of the Kanban board showing all columns and at least one user story in each relevant state.
 ---
 
@@ -58,8 +56,8 @@ Branch naming convention: `feature/<ticket-number>-<short-description>`
 Example: `feature/123-user-login`
 
 **Screenshots:**  
-![alt text](image-1.png)
-![alt text](image-2.png)
+<img width="1885" height="785" alt="image" src="https://github.com/user-attachments/assets/75590e1b-d20a-47bc-a281-4d6920efb46c" />
+<img width="840" height="74" alt="image" src="https://github.com/user-attachments/assets/2799e546-5d7c-4b70-95fc-306c888688de" />
 
 > Screenshot showing the new branch in GitHub and the branch creation via command line.
 
@@ -90,8 +88,8 @@ The pull request includes:
 The Kanban card is moved to **Review**.
 
 **Screenshot:**  
-![alt text](image-3.png)
-> Screenshot of the open pull request (in this case still marked as draft) on GitHub.
+<img width="1516" height="74" alt="image" src="https://github.com/user-attachments/assets/7716f54c-e583-499d-b4b7-4bc7bade2127" />
+> Screenshot of the open pull request on GitHub.
 
 ---
 
@@ -111,9 +109,9 @@ Once the pull request is approved and all checks pass:
 - The Kanban card is moved to **Done**
 
 **Screenshot:**  
-![alt text](image-4.png)
-![alt text](image-5.png)
-> Screenshot showing the merged pull request (as a commit on the `master` branch) and the updated Kanban cards.
+<img width="1506" height="235" alt="image" src="https://github.com/user-attachments/assets/f5e1b35f-d029-4419-abe0-6b610d0998ac" />
+<img width="432" height="242" alt="image" src="https://github.com/user-attachments/assets/4615dd55-b239-4dd1-8998-b7c620722595" />
+> Screenshot showing the merged pull request and the updated Kanban cards.
 
 ---
 
