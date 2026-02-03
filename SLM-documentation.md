@@ -79,11 +79,11 @@ During implementation, the Kanban card remains in **In Progress**.
 
 ### Step 4: Open a Pull Request
 
-After completing the implementation, a pull request (PR) is opened from the feature branch into `master`.
+After completing the implementation or preferably during the implementation, a (draft) pull request (PR) is opened from the feature branch into `master`.
 
 The pull request includes:
 - A short description of the implemented user story
-- A reference to the related Kanban card or issue
+- A reference to the related Kanban card or issue (usually of the form: closes #issue-id)
 
 The Kanban card is moved to **Review**.
 
