@@ -95,7 +95,7 @@ The Kanban card is moved to **Review**.
 
 ### Step 5: Review and Fixes
 
-If review comments are present, required changes are applied on the same feature branch and pushed to the remote branch.
+If review comments are present, required changes are applied on the same feature branch and pushed to the remote branch. Once the required changes have been pushed, the reviewer(s) (and only the reviewer(s)) are responsible for resolving their comments on the pull request.
 
 ---
 
@@ -103,7 +103,7 @@ If review comments are present, required changes are applied on the same feature
 
 ### Step 6: Merge Pull Request
 
-Once the pull request is approved and all checks pass:
+Once the pull request is approved, all comments are resolved, and all checks pass:
 - The pull request is merged into `master`
 - The feature branch is deleted automatically
 - The Kanban card is moved to **Done**
