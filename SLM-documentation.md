@@ -56,8 +56,8 @@ Branch naming convention: `feature/<ticket-number>-<short-description>`
 Example: `feature/123-user-login`
 
 **Screenshots:**  
-<img width="1885" height="785" alt="image" src="https://github.com/user-attachments/assets/75590e1b-d20a-47bc-a281-4d6920efb46c" />
-<img width="840" height="74" alt="image" src="https://github.com/user-attachments/assets/2799e546-5d7c-4b70-95fc-306c888688de" />
+<img style="max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/75590e1b-d20a-47bc-a281-4d6920efb46c" />
+<img style="max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/2799e546-5d7c-4b70-95fc-306c888688de" />
 
 > Screenshot showing the new branch in GitHub and the branch creation via command line.
 
@@ -88,7 +88,7 @@ The pull request includes:
 The Kanban card is moved to **Review**.
 
 **Screenshot:**  
-<img width="1516" height="74" alt="image" src="https://github.com/user-attachments/assets/7716f54c-e583-499d-b4b7-4bc7bade2127" />
+<img style="max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/7716f54c-e583-499d-b4b7-4bc7bade2127" />
 > Screenshot of the open pull request on GitHub.
 
 ---
@@ -109,8 +109,8 @@ Once the pull request is approved and all checks pass:
 - The Kanban card is moved to **Done**
 
 **Screenshot:**  
-<img width="1506" height="235" alt="image" src="https://github.com/user-attachments/assets/f5e1b35f-d029-4419-abe0-6b610d0998ac" />
-<img width="432" height="242" alt="image" src="https://github.com/user-attachments/assets/4615dd55-b239-4dd1-8998-b7c620722595" />
+<img style="max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/f5e1b35f-d029-4419-abe0-6b610d0998ac" />
+<img style="max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/4615dd55-b239-4dd1-8998-b7c620722595" />
 > Screenshot showing the merged pull request and the updated Kanban cards.
 
 ---
