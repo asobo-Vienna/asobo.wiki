@@ -57,7 +57,7 @@ Example: `feature/123-user-login`
 
 **Screenshots:**  
 <img style="max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/75590e1b-d20a-47bc-a281-4d6920efb46c" />
-<img style="max-width: 100%;" alt="image" src="https://github.com/user-attachments/assets/2799e546-5d7c-4b70-95fc-306c888688de" />
+<img style="max-width: 50%;" alt="image" src="https://github.com/user-attachments/assets/2799e546-5d7c-4b70-95fc-306c888688de" />
 
 > Screenshot showing the new branch in GitHub and the branch creation via command line.
 
