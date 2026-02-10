@@ -83,6 +83,7 @@ asobo/
 ### Database Configuration (Docker Compose)
 
 1. **Start the Database:**
+
 ⚠️ **Attention:** Make sure Docker Desktop is running before executing any Docker commands, such as `docker-compose up -d`.
 
 From the root directory of the project, run:
