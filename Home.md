@@ -189,7 +189,8 @@ These scripts will:
 2. Start the Spring Boot backend
 3. Launch the Angular frontend
 
-#### Example User Credentials
+
+### Example User Credentials:
 
 When the application is started using the provided run scripts, an example user is available for local testing.
 
