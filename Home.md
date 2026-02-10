@@ -47,11 +47,15 @@ asobo/
 │   ├── src/
 │   └── package.json
 │
-└── backend/           # Spring Boot application
-    ├── src/
-    │   ├── main/
-    │   │   ├── java/at/msm/asobo/
-    └── pom.xml
+├── backend/                   # Spring Boot application
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/at/msm/asobo/
+│   └── pom.xml
+│
+├── run.sh                     # Linux/Mac startup script
+├── run.bat                    # Windows startup script
+└── docker-compose.yml         # Database configuration
 ```
 
 ## Installation
@@ -165,6 +169,27 @@ export const environment = {
 ```
 
 ## Running the Application
+
+### Option 1: Using Run Scripts (Recommended)
+
+The easiest way to run the application is using the provided scripts from the project root directory:
+
+**On Linux/Mac:**
+```bash
+./run.sh
+```
+
+**On Windows:**
+```bash
+run.bat
+```
+
+These scripts will:
+1. Ensure the PostgreSQL database is running
+2. Start the Spring Boot backend
+3. Launch the Angular frontend
+
+### Option 2: Manual Execution
 
 ### Start Backend Server
 ```bash
